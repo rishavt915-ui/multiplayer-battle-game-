@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multiplayer Battle V2</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Menu -->
+    <div id="menu">
+
+        <h1>⚔️ MULTIPLAYER BATTLE</h1>
+
+        <input
+            id="nameInput"
+            type="text"
+            placeholder="Enter your name"
+            maxlength="16"
+        >
+
+        <button id="playButton">
+            PLAY
+        </button>
+
+        <div class="controls">
+            <p>🎮 W A S D — Move</p>
+            <p>🖱️ Mouse — Aim</p>
+            <p>🔫 Left Click — Shoot</p>
+            <p>🔄 R — Reload</p>
+        </div>
+
+    </div>
+
+    <!-- Game -->
+    <canvas id="game"></canvas>
+
+    <!-- HUD -->
+    <div id="hud">
+
+        <div class="hud-item">
+            ❤️
+            <span id="healthValue">100</span>
+        </div>
+
+        <div class="hud-item">
+            🔫
+            <span id="ammoValue">30</span>
+            /
+            <span id="maxAmmoValue">30</span>
+        </div>
+
+        <div class="hud-item">
+            💀
+            <span id="killsValue">0</span>
+        </div>
+
+        <div class="hud-item">
+            ☠️
+            <span id="deathsValue">0</span>
+        </div>
+
+        <div class="hud-item">
+            👥
+            <span id="playersValue">0</span>
+        </div>
+
+    </div>
+
+    <!-- Reload message -->
+    <div id="reloadMessage">
+        RELOADING...
+    </div>
+
+    <!-- Death screen -->
+    <div id="deathScreen">
+
+        <h1>YOU DIED</h1>
+
+        <p>Respawning...</p>
+
+    </div>
+
+    <!-- Leaderboard -->
+    <div id="leaderboard">
+
+        <h2>🏆 LEADERBOARD</h2>
+
+        <div id="leaderboardList"></div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="game.js"></script>
+
+</body>
+</html>

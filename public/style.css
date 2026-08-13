@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #101418;
+    font-family: Arial, sans-serif;
+    user-select: none;
+}
+
+canvas {
+    display: block;
+    cursor: crosshair;
+}
+
+/* MENU */
+
+#menu {
+    position: fixed;
+    z-index: 20;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 380px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    color: white;
+
+    background: rgba(10, 14, 20, 0.95);
+
+    border: 1px solid #333;
+
+    border-radius: 18px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+#menu h1 {
+    margin-bottom: 25px;
+
+    font-size: 30px;
+}
+
+#nameInput {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-bottom: 15px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+#playButton {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #00aaff;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#playButton:hover {
+    background: #008fd1;
+}
+
+.controls {
+    margin-top: 22px;
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    line-height: 23px;
+}
+
+/* HUD */
+
+#hud {
+    position: fixed;
+
+    z-index: 10;
+
+    top: 20px;
+    left: 20px;
+
+    display: none;
+
+    padding: 12px 16px;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 17px;
+}
+
+.hud-item {
+    margin-bottom: 5px;
+}
+
+.hud-item:last-child {
+    margin-bottom: 0;
+}
+
+/* RELOAD */
+
+#reloadMessage {
+    position: fixed;
+
+    z-index: 10;
+
+    top: 75%;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: none;
+
+    color: white;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+/* DEATH */
+
+#deathScreen {
+    position: fixed;
+
+    z-index: 15;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: none;
+
+    padding: 35px 50px;
+
+    text-align: center;
+
+    color: white;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    border-radius: 15px;
+}
+
+#deathScreen h1 {
+    margin-bottom: 10px;
+
+    font-size: 40px;
+}
+
+/* LEADERBOARD */
+
+#leaderboard {
+    position: fixed;
+
+    z-index: 10;
+
+    top: 20px;
+    right: 20px;
+
+    width: 210px;
+
+    display: none;
+
+    padding: 15px;
+
+    color: white;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    border-radius: 10px;
+}
+
+#leaderboard h2 {
+    margin-bottom: 10px;
+
+    font-size: 18px;
+
+    text-align: center;
+}
+
+.leaderboard-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 5px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    font-size: 14px;
+}
+
+.leaderboard-row:last-child {
+    border-bottom: none;
+}
